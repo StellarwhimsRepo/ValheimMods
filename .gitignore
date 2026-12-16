@@ -15,6 +15,10 @@
 /**/obj/
 /packages/
 
+# ignore custom workflows
+.github/workflows/mirror.yml
+.github/workflows/syncfork.yml
+
 # Always ignore the valheim assembly metadata as it gets updated each time a build happens
 ValheimUnity/Assets/ExternalLibraries/**.meta
 ValheimUnity/Assets/Exports.meta
